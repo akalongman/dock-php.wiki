@@ -1,4 +1,4 @@
-```conf
+```ini
 [global]
 error_log = /proc/self/fd/2
 daemonize = no
