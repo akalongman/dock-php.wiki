@@ -1,3 +1,4 @@
+```
 [PHP]
 engine = On
 short_open_tag = On
@@ -167,3 +168,4 @@ soap.wsdl_cache_limit = 5
 [sysvshm]
 [ldap]
 ldap.max_links = -1
+```
