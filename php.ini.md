@@ -1,4 +1,4 @@
-```
+```ini
 [PHP]
 engine = On
 short_open_tag = On
