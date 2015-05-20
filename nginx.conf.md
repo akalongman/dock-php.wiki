@@ -1,4 +1,4 @@
-```ini
+```lua
 
 upstream phpfcgi {
     server phpfpm:9000;
