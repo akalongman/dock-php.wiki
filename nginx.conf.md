@@ -1,4 +1,5 @@
 ```ini
+
 upstream phpfcgi {
     server phpfpm:9000;
 }
@@ -23,4 +24,5 @@ server {
         fastcgi_index index.php;
     }
 }
+
 ```
